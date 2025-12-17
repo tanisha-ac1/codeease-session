@@ -4,12 +4,15 @@
   align-items: center;
   justify-content: center;
   height: 100vh;
-  background: linear-gradient(135deg, #282c34, #3a3f47);
-  color: #fff;
-  font-family: Arial, sans-serif;
-  padding: 1rem;
+   background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80') no-repeat center center fixed; 
+
+  background-size: cover;
+  color:yellow;
+  font-family: 'Arial Bold', sans-serif;
+  padding: 1.9rem;
   box-sizing: border-box;
 }
+
 
 .title {
   font-size: 3.5rem;
@@ -18,9 +21,11 @@
 }
 
 .subtitle {
-  font-size: 1.75rem;
-  margin-bottom: 2.5rem;
-  color: #dcdcdc;
+  font-size: 2rem;
+  font-family: 'Arial Bold', sans-serif;
+  margin-bottom: 3rem;
+  color:yellowgreen;
+  background:linear-gradient(200deg, #282c34,Black);
 }
 
 .buttonContainer {
@@ -32,8 +37,8 @@
   padding: 0.75rem 2rem;
   font-size: 1.1rem;
   font-weight: bold;
-  color: #fff;
-  background-color: #007bff;
+  color: #ffffff;
+  background-color:rgb(48, 75, 6);
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -42,7 +47,7 @@
 }
 
 .button:hover {
-  background-color: #0056b3;
+  background-color: yellowgreen;
   transform: translateY(-2px);
   box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
 }
@@ -50,4 +55,5 @@
 .button:active {
   transform: translateY(0);
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  
 }
